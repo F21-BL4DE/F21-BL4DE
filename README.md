@@ -1,4 +1,11 @@
-## Hi there 👋
+## Hello
+
+Iam Shelvin, a software programmer from Fiji who has a hobby of making video games.
+
+This profile illustrates projects that I have made using various game engines and programming languages. My main purpose is to
+improve my video game development skills so that I can make it my full time job.
+
+It is difficult, but heck it'll be fun
 
 <!--
 **F21-BL4DE/F21-BL4DE** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
